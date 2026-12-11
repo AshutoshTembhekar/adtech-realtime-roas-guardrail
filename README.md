@@ -3,6 +3,7 @@
 **Kafka (KRaft) · Python stream processing · PostgreSQL · Streamlit · Docker**
 
 [![CI](https://github.com/AshutoshTembhekar/adtech-realtime-roas-guardrail/actions/workflows/ci.yml/badge.svg)](https://github.com/AshutoshTembhekar/adtech-realtime-roas-guardrail/actions)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 A streaming analytics and automated decisioning pipeline that watches live ad clicks and delayed conversions, **filters out click-fraud (Invalid Traffic) bursts as they happen**, and recommends budget and bid changes **before a poor-ROAS campaign burns through its daily spend**.
 
@@ -123,6 +124,7 @@ flowchart TD
     Root --> PYPROJ["pyproject.toml"]
     Root --> REQ["requirements.txt"]
     Root --> GIT[".gitignore"]
+    Root --> LIC["LICENSE<br/>(MIT)"]
     Root --> README["README.md"]
 
     SRC --> INIT["__init__.py"]
@@ -232,6 +234,12 @@ docker compose down        # add -v to also delete the PostgreSQL data
 - Add Schema Registry (Avro or Protobuf) for event contracts
 - Replace the Z-score with a robust (median/MAD) detector and compare false-positive rates
 - Add Prometheus and Grafana for pipeline health metrics such as consumer lag and DLQ volume
+
+---
+
+## 📄 License
+
+This project is released under the [MIT License](LICENSE). You are free to use, modify and distribute it, provided the copyright notice is kept.
 
 ---
 
