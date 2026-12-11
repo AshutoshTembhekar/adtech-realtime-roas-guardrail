@@ -6,8 +6,9 @@
 
 A streaming analytics and automated decisioning pipeline that watches live ad clicks and delayed conversions, **filters out click-fraud (Invalid Traffic) bursts as they happen**, and recommends budget and bid changes **before a poor-ROAS campaign burns through its daily spend**.
 
-<!-- TODO: add a screenshot or GIF of the Streamlit console at docs/images/dashboard_preview.png and show it here:
-![Streamlit Ops Console](docs/images/dashboard_preview.png) -->
+![Live Ops Console](docs/dashboard_preview.png)
+
+*The Streamlit ops console, reading campaign metrics and recommendations from PostgreSQL.*
 
 ---
 
